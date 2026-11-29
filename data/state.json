@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 43,
+    "energy": 25,
     "history": [
       {
         "place": "黄山",
@@ -668,42 +668,52 @@
         "scene": "snow",
         "date": "2026-11-28",
         "rest": false
+      },
+      {
+        "place": "泉州",
+        "spot": "老街巷口",
+        "souvenir": "红砖拓印",
+        "diary": "穿过弯弯的巷子，在老墙边等了一阵舒服的风。",
+        "scene": "city",
+        "date": "2026-11-29",
+        "rest": false
       }
     ],
-    "travel_count": 55,
-    "day": "2026-11-28",
+    "travel_count": 56,
+    "day": "2026-11-29",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "site": {
-      "name": "因果小画板",
-      "url": "https://ncase.me/loopy/",
-      "tag": "脑洞实验",
-      "hint": "把想法画成会运转的圈",
-      "how": "先看示例，点圆点上的加减符号，观察变化沿着箭头传递。"
+      "name": "窗外的世界",
+      "url": "https://www.window-swap.com/",
+      "tag": "云旅行",
+      "hint": "借一扇别人的窗，看世界",
+      "how": "点打开窗户的按钮，看来自别处的风景和环境声音；部分功能需要注册。"
     },
     "cycle_used": [
       "https://littlealchemy2.com/",
-      "https://ncase.me/loopy/"
+      "https://ncase.me/loopy/",
+      "https://www.window-swap.com/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-11-28 15:47",
-      "success_at": "2026-11-28 15:47",
+      "checked_at": "2026-11-29 15:26",
+      "success_at": "2026-11-29 15:26",
       "offers": []
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-11-28 15:47",
-      "success_at": "2026-11-28 15:47",
+      "checked_at": "2026-11-29 15:26",
+      "success_at": "2026-11-29 15:26",
       "offers": []
     }
   },
-  "updated_at": "2026-11-28 15:47",
-  "snake_day": "2026-11-28"
+  "updated_at": "2026-11-29 15:26",
+  "snake_day": "2026-11-29"
 }
