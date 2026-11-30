@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 25,
+    "energy": 7,
     "history": [
       {
         "place": "黄山",
@@ -677,43 +677,53 @@
         "scene": "city",
         "date": "2026-11-29",
         "rest": false
+      },
+      {
+        "place": "杭州",
+        "spot": "西湖",
+        "souvenir": "荷叶书签",
+        "diary": "沿着湖边慢慢走，捡到一片像小伞的叶子。",
+        "scene": "lake",
+        "date": "2026-11-30",
+        "rest": false
       }
     ],
-    "travel_count": 56,
-    "day": "2026-11-29",
+    "travel_count": 57,
+    "day": "2026-11-30",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "site": {
-      "name": "窗外的世界",
-      "url": "https://www.window-swap.com/",
-      "tag": "云旅行",
-      "hint": "借一扇别人的窗，看世界",
-      "how": "点打开窗户的按钮，看来自别处的风景和环境声音；部分功能需要注册。"
+      "name": "全球电台花园",
+      "url": "https://radio.garden/",
+      "tag": "声音旅行",
+      "hint": "把地球当成收音机",
+      "how": "拖动地球选择绿色圆点，听当地电台；浏览器可能需要先点一下才会播放声音。"
     },
     "cycle_used": [
       "https://littlealchemy2.com/",
       "https://ncase.me/loopy/",
-      "https://www.window-swap.com/"
+      "https://www.window-swap.com/",
+      "https://radio.garden/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-11-29 15:26",
-      "success_at": "2026-11-29 15:26",
+      "checked_at": "2026-11-30 16:20",
+      "success_at": "2026-11-30 16:20",
       "offers": []
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-11-29 15:26",
-      "success_at": "2026-11-29 15:26",
+      "checked_at": "2026-11-30 16:20",
+      "success_at": "2026-11-30 16:20",
       "offers": []
     }
   },
-  "updated_at": "2026-11-29 15:26",
-  "snake_day": "2026-11-29"
+  "updated_at": "2026-11-30 16:20",
+  "snake_day": "2026-11-30"
 }
