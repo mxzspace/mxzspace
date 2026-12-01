@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 7,
+    "energy": 52,
     "history": [
       {
         "place": "黄山",
@@ -686,44 +686,54 @@
         "scene": "lake",
         "date": "2026-11-30",
         "rest": false
+      },
+      {
+        "date": "2026-12-02",
+        "place": "在家",
+        "spot": "荷叶小屋",
+        "souvenir": "休息日印章",
+        "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
+        "scene": "lake",
+        "rest": true
       }
     ],
     "travel_count": 57,
-    "day": "2026-11-30",
+    "day": "2026-12-02",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "site": {
-      "name": "全球电台花园",
-      "url": "https://radio.garden/",
-      "tag": "声音旅行",
-      "hint": "把地球当成收音机",
-      "how": "拖动地球选择绿色圆点，听当地电台；浏览器可能需要先点一下才会播放声音。"
+      "name": "格子作曲机",
+      "url": "https://musiclab.chromeexperiments.com/Song-Maker/",
+      "tag": "音乐玩具",
+      "hint": "画几格，就有一首歌",
+      "how": "在彩色格子里点几下，再点左下角播放三角形，听你的旋律。"
     },
     "cycle_used": [
       "https://littlealchemy2.com/",
       "https://ncase.me/loopy/",
       "https://www.window-swap.com/",
-      "https://radio.garden/"
+      "https://radio.garden/",
+      "https://musiclab.chromeexperiments.com/Song-Maker/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-11-30 16:20",
-      "success_at": "2026-11-30 16:20",
+      "checked_at": "2026-12-02 00:04",
+      "success_at": "2026-12-02 00:04",
       "offers": []
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-11-30 16:20",
-      "success_at": "2026-11-30 16:20",
+      "checked_at": "2026-12-02 00:04",
+      "success_at": "2026-12-02 00:04",
       "offers": []
     }
   },
-  "updated_at": "2026-11-30 16:20",
-  "snake_day": "2026-11-30"
+  "updated_at": "2026-12-02 00:04",
+  "snake_day": "2026-12-02"
 }
