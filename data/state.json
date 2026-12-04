@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 34,
+    "energy": 16,
     "history": [
       {
         "place": "黄山",
@@ -704,22 +704,31 @@
         "scene": "mountain",
         "date": "2026-12-03",
         "rest": false
+      },
+      {
+        "place": "呼伦贝尔",
+        "spot": "草原营地",
+        "souvenir": "草叶手环",
+        "diary": "草地一直铺到天边，今晚的帐篷要离星星近一点。",
+        "scene": "forest",
+        "date": "2026-12-04",
+        "rest": false
       }
     ],
-    "travel_count": 58,
-    "day": "2026-12-03",
+    "travel_count": 59,
+    "day": "2026-12-04",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "site": {
-      "name": "无尽画卷",
-      "url": "https://zoomquilt.org/",
-      "tag": "视觉旅行",
-      "hint": "一幅永远走不到尽头的画",
-      "how": "打开后看画面不断放大，按页面提示可以调整速度。"
+      "name": "沙粒实验室",
+      "url": "https://sandspiel.club/",
+      "tag": "解压玩具",
+      "hint": "一把沙，一整个小世界",
+      "how": "在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。"
     },
     "cycle_used": [
       "https://littlealchemy2.com/",
@@ -727,23 +736,56 @@
       "https://www.window-swap.com/",
       "https://radio.garden/",
       "https://musiclab.chromeexperiments.com/Song-Maker/",
-      "https://zoomquilt.org/"
+      "https://zoomquilt.org/",
+      "https://sandspiel.club/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-03 05:37",
-      "success_at": "2026-12-03 05:37",
-      "offers": []
+      "checked_at": "2026-12-04 09:04",
+      "success_at": "2026-12-04 09:04",
+      "offers": [
+        {
+          "id": "3896600",
+          "name": "Edge of Memories - Legacy Costume Pack",
+          "kind": "keep",
+          "note": "在 12 月 17 日 上午 1:00 前获取该商品，即可免费保留。 存在一些限制。",
+          "url": "https://store.steampowered.com/app/3896600/?cc=cn&l=schinese",
+          "dlc": true
+        },
+        {
+          "id": "844890",
+          "name": "《战舰世界》—入门包：石锤号",
+          "kind": "keep",
+          "note": "在 12 月 25 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。",
+          "url": "https://store.steampowered.com/app/844890/?cc=cn&l=schinese",
+          "dlc": true
+        }
+      ]
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-03 05:37",
-      "success_at": "2026-12-03 05:37",
-      "offers": []
+      "checked_at": "2026-12-04 09:04",
+      "success_at": "2026-12-04 09:04",
+      "offers": [
+        {
+          "id": "1151340",
+          "name": "Fallout 76",
+          "kind": "trial",
+          "note": "Steam 官方推荐栏标为限时试玩；结束时间和地区资格请打开商店确认。",
+          "url": "https://store.steampowered.com/app/1151340/?cc=cn&l=schinese"
+        },
+        {
+          "id": "1268750",
+          "name": "Starship Troopers: Extermination",
+          "kind": "trial",
+          "note": "Steam 官方推荐栏标为限时试玩；结束时间和地区资格请打开商店确认。",
+          "url": "https://store.steampowered.com/app/1268750/?cc=cn&l=schinese"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-03 05:37",
-  "snake_day": "2026-12-03"
+  "updated_at": "2026-12-04 09:04",
+  "snake_day": "2026-12-04"
 }
