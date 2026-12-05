@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 16,
+    "energy": 61,
     "history": [
       {
         "place": "黄山",
@@ -713,22 +713,31 @@
         "scene": "forest",
         "date": "2026-12-04",
         "rest": false
+      },
+      {
+        "date": "2026-12-05",
+        "place": "在家",
+        "spot": "荷叶小屋",
+        "souvenir": "休息日印章",
+        "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
+        "scene": "lake",
+        "rest": true
       }
     ],
     "travel_count": 59,
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "site": {
-      "name": "沙粒实验室",
-      "url": "https://sandspiel.club/",
-      "tag": "解压玩具",
-      "hint": "一把沙，一整个小世界",
-      "how": "在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。"
+      "name": "掌上星空",
+      "url": "https://stellarium-web.org/",
+      "tag": "看星星",
+      "hint": "今晚，抬头之外的宇宙",
+      "how": "拖动画面转动视角，滚轮缩放；可以搜索星体。部分菜单为英文，不影响看星空。"
     },
     "cycle_used": [
       "https://littlealchemy2.com/",
@@ -737,14 +746,15 @@
       "https://radio.garden/",
       "https://musiclab.chromeexperiments.com/Song-Maker/",
       "https://zoomquilt.org/",
-      "https://sandspiel.club/"
+      "https://sandspiel.club/",
+      "https://stellarium-web.org/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-04 09:04",
-      "success_at": "2026-12-04 09:04",
+      "checked_at": "2026-12-05 15:44",
+      "success_at": "2026-12-05 15:44",
       "offers": [
         {
           "id": "3896600",
@@ -766,8 +776,8 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-04 09:04",
-      "success_at": "2026-12-04 09:04",
+      "checked_at": "2026-12-05 15:44",
+      "success_at": "2026-12-05 15:44",
       "offers": [
         {
           "id": "1151340",
@@ -786,6 +796,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04 09:04",
-  "snake_day": "2026-12-04"
+  "updated_at": "2026-12-05 15:44",
+  "snake_day": "2026-12-05"
 }
