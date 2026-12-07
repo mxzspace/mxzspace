@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 43,
+    "energy": 25,
     "history": [
       {
         "place": "黄山",
@@ -731,40 +731,41 @@
         "scene": "forest",
         "date": "2026-12-06",
         "rest": false
+      },
+      {
+        "place": "厦门",
+        "spot": "海边小路",
+        "souvenir": "贝壳纽扣",
+        "diary": "跟着潮声走了很远，把一枚贝壳装进背包。",
+        "scene": "sea",
+        "date": "2026-12-07",
+        "rest": false
       }
     ],
-    "travel_count": 60,
-    "day": "2026-12-06",
+    "travel_count": 61,
+    "day": "2026-12-07",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "site": {
-      "name": "地球风场",
-      "url": "https://earth.nullschool.net/zh-cn/",
-      "tag": "地球观察",
-      "hint": "一颗会流动的地球",
-      "how": "拖动地球、滚轮缩放，看空气在地球上画线。左下角可切换图层。"
+      "name": "无尽画卷",
+      "url": "https://zoomquilt.org/",
+      "tag": "视觉旅行",
+      "hint": "一幅永远走不到尽头的画",
+      "how": "打开后看画面不断放大，按页面提示可以调整速度。"
     },
     "cycle_used": [
-      "https://littlealchemy2.com/",
-      "https://ncase.me/loopy/",
-      "https://www.window-swap.com/",
-      "https://radio.garden/",
-      "https://musiclab.chromeexperiments.com/Song-Maker/",
-      "https://zoomquilt.org/",
-      "https://sandspiel.club/",
-      "https://stellarium-web.org/",
-      "https://earth.nullschool.net/zh-cn/"
+      "https://zoomquilt.org/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-06 15:30",
-      "success_at": "2026-12-06 15:30",
+      "checked_at": "2026-12-07 16:09",
+      "success_at": "2026-12-07 16:09",
       "offers": [
         {
           "id": "3896600",
@@ -786,26 +787,26 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-06 15:30",
-      "success_at": "2026-12-06 15:30",
+      "checked_at": "2026-12-07 16:09",
+      "success_at": "2026-12-07 16:09",
       "offers": [
-        {
-          "id": "1268750",
-          "name": "Starship Troopers: Extermination",
-          "kind": "trial",
-          "note": "Steam 官方推荐栏标为限时试玩；结束时间和地区资格请打开商店确认。",
-          "url": "https://store.steampowered.com/app/1268750/?cc=cn&l=schinese"
-        },
         {
           "id": "1151340",
           "name": "Fallout 76",
           "kind": "trial",
           "note": "Steam 官方推荐栏标为限时试玩；结束时间和地区资格请打开商店确认。",
           "url": "https://store.steampowered.com/app/1151340/?cc=cn&l=schinese"
+        },
+        {
+          "id": "1268750",
+          "name": "Starship Troopers: Extermination",
+          "kind": "trial",
+          "note": "Steam 官方推荐栏标为限时试玩；结束时间和地区资格请打开商店确认。",
+          "url": "https://store.steampowered.com/app/1268750/?cc=cn&l=schinese"
         }
       ]
     }
   },
-  "updated_at": "2026-12-06 15:30",
-  "snake_day": "2026-12-06"
+  "updated_at": "2026-12-07 16:09",
+  "snake_day": "2026-12-07"
 }
