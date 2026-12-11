@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 34,
+    "energy": 16,
     "history": [
       {
         "place": "黄山",
@@ -767,36 +767,54 @@
         "scene": "city",
         "date": "2026-12-10",
         "rest": false
+      },
+      {
+        "place": "洛阳",
+        "spot": "花园小径",
+        "souvenir": "花瓣书签",
+        "diary": "花开得太热闹，我只好把背包放下来多看一会。",
+        "scene": "forest",
+        "date": "2026-12-11",
+        "rest": false
       }
     ],
-    "travel_count": 63,
-    "day": "2026-12-10",
+    "travel_count": 64,
+    "day": "2026-12-11",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "site": {
-      "name": "全球电台花园",
-      "url": "https://radio.garden/",
-      "tag": "声音旅行",
-      "hint": "把地球当成收音机",
-      "how": "拖动地球选择绿色圆点，听当地电台；浏览器可能需要先点一下才会播放声音。"
+      "name": "掌上星空",
+      "url": "https://stellarium-web.org/",
+      "tag": "看星星",
+      "hint": "今晚，抬头之外的宇宙",
+      "how": "拖动画面转动视角，滚轮缩放；可以搜索星体。部分菜单为英文，不影响看星空。"
     },
     "cycle_used": [
       "https://zoomquilt.org/",
       "https://www.window-swap.com/",
       "https://musiclab.chromeexperiments.com/Song-Maker/",
-      "https://radio.garden/"
+      "https://radio.garden/",
+      "https://stellarium-web.org/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-10 22:27",
-      "success_at": "2026-12-10 22:27",
+      "checked_at": "2026-12-11 23:04",
+      "success_at": "2026-12-11 23:04",
       "offers": [
+        {
+          "id": "1300710",
+          "name": "Dying Light - Hellraid",
+          "kind": "keep",
+          "note": "在 12 月 13 日 上午 3:00 前获取该商品，即可免费保留。 存在一些限制。",
+          "url": "https://store.steampowered.com/app/1300710/?cc=cn&l=schinese",
+          "dlc": true
+        },
         {
           "id": "204450",
           "name": "Call of Juarez: Gunslinger",
@@ -814,6 +832,14 @@
           "dlc": true
         },
         {
+          "id": "4355450",
+          "name": "《消逝的光芒：困兽》“动作巨星”必备包",
+          "kind": "keep",
+          "note": "在 12 月 13 日 上午 3:00 前获取该商品，即可免费保留。 存在一些限制。",
+          "url": "https://store.steampowered.com/app/4355450/?cc=cn&l=schinese",
+          "dlc": true
+        },
+        {
           "id": "844890",
           "name": "《战舰世界》—入门包：石锤号",
           "kind": "keep",
@@ -825,11 +851,19 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-10 22:27",
-      "success_at": "2026-12-10 22:27",
-      "offers": []
+      "checked_at": "2026-12-11 23:04",
+      "success_at": "2026-12-11 23:04",
+      "offers": [
+        {
+          "id": "1623730",
+          "name": "Palworld / 幻兽帕鲁",
+          "kind": "trial",
+          "note": "Steam 官方推荐栏标为限时试玩；结束时间和地区资格请打开商店确认。",
+          "url": "https://store.steampowered.com/app/1623730/?cc=cn&l=schinese"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-10 22:27",
-  "snake_day": "2026-12-10"
+  "updated_at": "2026-12-11 23:04",
+  "snake_day": "2026-12-11"
 }
