@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 16,
+    "energy": 61,
     "history": [
       {
         "place": "黄山",
@@ -776,36 +776,46 @@
         "scene": "forest",
         "date": "2026-12-11",
         "rest": false
+      },
+      {
+        "date": "2026-12-12",
+        "place": "在家",
+        "spot": "荷叶小屋",
+        "souvenir": "休息日印章",
+        "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
+        "scene": "lake",
+        "rest": true
       }
     ],
     "travel_count": 64,
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "site": {
-      "name": "掌上星空",
-      "url": "https://stellarium-web.org/",
-      "tag": "看星星",
-      "hint": "今晚，抬头之外的宇宙",
-      "how": "拖动画面转动视角，滚轮缩放；可以搜索星体。部分菜单为英文，不影响看星空。"
+      "name": "沙粒实验室",
+      "url": "https://sandspiel.club/",
+      "tag": "解压玩具",
+      "hint": "一把沙，一整个小世界",
+      "how": "在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。"
     },
     "cycle_used": [
       "https://zoomquilt.org/",
       "https://www.window-swap.com/",
       "https://musiclab.chromeexperiments.com/Song-Maker/",
       "https://radio.garden/",
-      "https://stellarium-web.org/"
+      "https://stellarium-web.org/",
+      "https://sandspiel.club/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-11 23:04",
-      "success_at": "2026-12-11 23:04",
+      "checked_at": "2026-12-12 22:47",
+      "success_at": "2026-12-12 22:47",
       "offers": [
         {
           "id": "1300710",
@@ -814,14 +824,6 @@
           "note": "在 12 月 13 日 上午 3:00 前获取该商品，即可免费保留。 存在一些限制。",
           "url": "https://store.steampowered.com/app/1300710/?cc=cn&l=schinese",
           "dlc": true
-        },
-        {
-          "id": "204450",
-          "name": "Call of Juarez: Gunslinger",
-          "kind": "keep",
-          "note": "在 12 月 11 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。",
-          "url": "https://store.steampowered.com/app/204450/?cc=cn&l=schinese",
-          "dlc": false
         },
         {
           "id": "3896600",
@@ -851,8 +853,8 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-11 23:04",
-      "success_at": "2026-12-11 23:04",
+      "checked_at": "2026-12-12 22:47",
+      "success_at": "2026-12-12 22:47",
       "offers": [
         {
           "id": "1623730",
@@ -864,6 +866,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-11 23:04",
-  "snake_day": "2026-12-11"
+  "updated_at": "2026-12-12 22:47",
+  "snake_day": "2026-12-12"
 }
