@@ -2,7 +2,7 @@
 
 <p align="center"><a href="#steam">🎮 捡游戏</a>　·　<a href="#frog">🐸 看小呱</a>　·　<a href="#box">🎁 拆盲盒</a>　·　<a href="#snake">🐍 看贪吃蛇</a>　·　<a href="https://github.com/mxzspace/mxzspace/blob/main/使用指南.md">📖 操作备忘</a></p>
 
-> 上次更新：北京时间 2026-12-12 22:47 · 每天 08:17 自动更新。
+> 上次更新：北京时间 2026-12-13 21:27 · 每天 08:17 自动更新。
 
 <a id="steam"></a>
 ## 🎮 Steam 免费游戏雷达
@@ -11,19 +11,15 @@
 
 ### 🎁 限时领取 · 永久保留
 
-检查时间：2026-12-12 22:47（北京时间）
-
-<p><strong>Dying Light - Hellraid</strong> · 游戏附加内容，可能需要本体<br>在 12 月 13 日 上午 3:00 前获取该商品，即可免费保留。 存在一些限制。<br><a href="https://store.steampowered.com/app/1300710/?cc=cn&amp;l=schinese">去 Steam 看看 →</a></p>
+检查时间：2026-12-13 21:27（北京时间）
 
 <p><strong>Edge of Memories - Legacy Costume Pack</strong> · 游戏附加内容，可能需要本体<br>在 12 月 17 日 上午 1:00 前获取该商品，即可免费保留。 存在一些限制。<br><a href="https://store.steampowered.com/app/3896600/?cc=cn&amp;l=schinese">去 Steam 看看 →</a></p>
-
-<p><strong>《消逝的光芒：困兽》“动作巨星”必备包</strong> · 游戏附加内容，可能需要本体<br>在 12 月 13 日 上午 3:00 前获取该商品，即可免费保留。 存在一些限制。<br><a href="https://store.steampowered.com/app/4355450/?cc=cn&amp;l=schinese">去 Steam 看看 →</a></p>
 
 <p><strong>《战舰世界》—入门包：石锤号</strong> · 游戏附加内容，可能需要本体<br>在 12 月 25 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。<br><a href="https://store.steampowered.com/app/844890/?cc=cn&amp;l=schinese">去 Steam 看看 →</a></p>
 
 ### ⏳ 免费周末 · 限时试玩
 
-检查时间：2026-12-12 22:47（北京时间）
+检查时间：2026-12-13 21:27（北京时间）
 
 <p><strong>Palworld / 幻兽帕鲁</strong> · 限时试玩，结束后通常需要购买<br>Steam 官方推荐栏标为限时试玩；结束时间和地区资格请打开商店确认。<br><a href="https://store.steampowered.com/app/1623730/?cc=cn&amp;l=schinese">去 Steam 看看 →</a></p>
 
@@ -32,9 +28,9 @@
 <a id="frog"></a>
 ## 🐸 小呱的慢旅行
 
-![小呱今天的明信片](https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/frog-3a0b885048e7.svg)
+![小呱今天的明信片](https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/frog-ae3d67657ef9.svg)
 
-**体力：61/100**　·　**旅行：64 次**　·　**明天：体力够就出发**
+**体力：43/100**　·　**旅行：65 次**　·　**明天：体力够就出发**
 
 今天还没喂。
 
@@ -42,21 +38,21 @@
 
 <sub>点完操作，还要在下一页点绿色的「Submit new issue」（提交），再回来刷新。每天喂一次就够，不喂也会自己休息。</sub>
 
-![最近的旅行足迹](https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/footprints.svg?v=2026-12-12)
+![最近的旅行足迹](https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/footprints.svg?v=2026-12-13)
 
 <a id="box"></a>
 ## 🎁 今日网站盲盒
 
-**2026-12-12**　·　提示：**一把沙，一整个小世界**
+**2026-12-13**　·　提示：**一颗会流动的地球**
 
 <details>
 <summary>拆开看看</summary>
 
-### 沙粒实验室
+### 地球风场
 
-**解压玩具** · 在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。
+**地球观察** · 拖动地球、滚轮缩放，看空气在地球上画线。左下角可切换图层。
 
-[🚀 打开今天的网站](https://sandspiel.club/)
+[🚀 打开今天的网站](https://earth.nullschool.net/zh-cn/)
 
 每天换一个，一轮抽完再重复。遇到英文就用浏览器翻译。
 
@@ -66,11 +62,11 @@
 ## 🐍 我的贡献贪吃蛇
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/snake-dark-9496e242a0f3.svg">
-  <img alt="贪吃蛇正在吃我的真实 GitHub 贡献格子" src="https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/snake-9496e242a0f3.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/snake-dark-50b6c91b9e90.svg">
+  <img alt="贪吃蛇正在吃我的真实 GitHub 贡献格子" src="https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/snake-50b6c91b9e90.svg" width="100%">
 </picture>
 
-更新于 2026-12-12 · 看看最近的贡献格子。
+更新于 2026-12-13 · 看看最近的贡献格子。
 
 <sub>动画来源：<a href="https://github.com/Platane/snk">Platane/snk</a></sub>
 

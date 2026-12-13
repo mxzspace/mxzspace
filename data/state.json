@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 61,
+    "energy": 43,
     "history": [
       {
         "place": "黄山",
@@ -785,22 +785,31 @@
         "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
         "scene": "lake",
         "rest": true
+      },
+      {
+        "place": "泉州",
+        "spot": "老街巷口",
+        "souvenir": "红砖拓印",
+        "diary": "穿过弯弯的巷子，在老墙边等了一阵舒服的风。",
+        "scene": "city",
+        "date": "2026-12-13",
+        "rest": false
       }
     ],
-    "travel_count": 64,
-    "day": "2026-12-12",
+    "travel_count": 65,
+    "day": "2026-12-13",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "site": {
-      "name": "沙粒实验室",
-      "url": "https://sandspiel.club/",
-      "tag": "解压玩具",
-      "hint": "一把沙，一整个小世界",
-      "how": "在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。"
+      "name": "地球风场",
+      "url": "https://earth.nullschool.net/zh-cn/",
+      "tag": "地球观察",
+      "hint": "一颗会流动的地球",
+      "how": "拖动地球、滚轮缩放，看空气在地球上画线。左下角可切换图层。"
     },
     "cycle_used": [
       "https://zoomquilt.org/",
@@ -808,37 +817,22 @@
       "https://musiclab.chromeexperiments.com/Song-Maker/",
       "https://radio.garden/",
       "https://stellarium-web.org/",
-      "https://sandspiel.club/"
+      "https://sandspiel.club/",
+      "https://earth.nullschool.net/zh-cn/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-12 22:47",
-      "success_at": "2026-12-12 22:47",
+      "checked_at": "2026-12-13 21:27",
+      "success_at": "2026-12-13 21:27",
       "offers": [
-        {
-          "id": "1300710",
-          "name": "Dying Light - Hellraid",
-          "kind": "keep",
-          "note": "在 12 月 13 日 上午 3:00 前获取该商品，即可免费保留。 存在一些限制。",
-          "url": "https://store.steampowered.com/app/1300710/?cc=cn&l=schinese",
-          "dlc": true
-        },
         {
           "id": "3896600",
           "name": "Edge of Memories - Legacy Costume Pack",
           "kind": "keep",
           "note": "在 12 月 17 日 上午 1:00 前获取该商品，即可免费保留。 存在一些限制。",
           "url": "https://store.steampowered.com/app/3896600/?cc=cn&l=schinese",
-          "dlc": true
-        },
-        {
-          "id": "4355450",
-          "name": "《消逝的光芒：困兽》“动作巨星”必备包",
-          "kind": "keep",
-          "note": "在 12 月 13 日 上午 3:00 前获取该商品，即可免费保留。 存在一些限制。",
-          "url": "https://store.steampowered.com/app/4355450/?cc=cn&l=schinese",
           "dlc": true
         },
         {
@@ -853,8 +847,8 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-12 22:47",
-      "success_at": "2026-12-12 22:47",
+      "checked_at": "2026-12-13 21:27",
+      "success_at": "2026-12-13 21:27",
       "offers": [
         {
           "id": "1623730",
@@ -866,6 +860,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-12 22:47",
-  "snake_day": "2026-12-12"
+  "updated_at": "2026-12-13 21:27",
+  "snake_day": "2026-12-13"
 }
