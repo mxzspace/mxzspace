@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 43,
+    "energy": 25,
     "history": [
       {
         "place": "黄山",
@@ -794,22 +794,31 @@
         "scene": "city",
         "date": "2026-12-13",
         "rest": false
+      },
+      {
+        "place": "呼伦贝尔",
+        "spot": "草原营地",
+        "souvenir": "草叶手环",
+        "diary": "草地一直铺到天边，今晚的帐篷要离星星近一点。",
+        "scene": "forest",
+        "date": "2026-12-14",
+        "rest": false
       }
     ],
-    "travel_count": 65,
-    "day": "2026-12-13",
+    "travel_count": 66,
+    "day": "2026-12-14",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "site": {
-      "name": "地球风场",
-      "url": "https://earth.nullschool.net/zh-cn/",
-      "tag": "地球观察",
-      "hint": "一颗会流动的地球",
-      "how": "拖动地球、滚轮缩放，看空气在地球上画线。左下角可切换图层。"
+      "name": "因果小画板",
+      "url": "https://ncase.me/loopy/",
+      "tag": "脑洞实验",
+      "hint": "把想法画成会运转的圈",
+      "how": "先看示例，点圆点上的加减符号，观察变化沿着箭头传递。"
     },
     "cycle_used": [
       "https://zoomquilt.org/",
@@ -818,14 +827,15 @@
       "https://radio.garden/",
       "https://stellarium-web.org/",
       "https://sandspiel.club/",
-      "https://earth.nullschool.net/zh-cn/"
+      "https://earth.nullschool.net/zh-cn/",
+      "https://ncase.me/loopy/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-13 21:27",
-      "success_at": "2026-12-13 21:27",
+      "checked_at": "2026-12-14 22:03",
+      "success_at": "2026-12-14 22:03",
       "offers": [
         {
           "id": "3896600",
@@ -847,8 +857,8 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-13 21:27",
-      "success_at": "2026-12-13 21:27",
+      "checked_at": "2026-12-14 22:03",
+      "success_at": "2026-12-14 22:03",
       "offers": [
         {
           "id": "1623730",
@@ -860,6 +870,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-13 21:27",
-  "snake_day": "2026-12-13"
+  "updated_at": "2026-12-14 22:03",
+  "snake_day": "2026-12-14"
 }
