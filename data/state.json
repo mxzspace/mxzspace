@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 25,
+    "energy": 7,
     "history": [
       {
         "place": "黄山",
@@ -803,22 +803,31 @@
         "scene": "forest",
         "date": "2026-12-14",
         "rest": false
+      },
+      {
+        "place": "杭州",
+        "spot": "西湖",
+        "souvenir": "荷叶书签",
+        "diary": "沿着湖边慢慢走，捡到一片像小伞的叶子。",
+        "scene": "lake",
+        "date": "2026-12-16",
+        "rest": false
       }
     ],
-    "travel_count": 66,
-    "day": "2026-12-14",
+    "travel_count": 67,
+    "day": "2026-12-16",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "site": {
-      "name": "因果小画板",
-      "url": "https://ncase.me/loopy/",
-      "tag": "脑洞实验",
-      "hint": "把想法画成会运转的圈",
-      "how": "先看示例，点圆点上的加减符号，观察变化沿着箭头传递。"
+      "name": "小小炼金术",
+      "url": "https://littlealchemy2.com/",
+      "tag": "合成游戏",
+      "hint": "水、火、空气，会合成什么",
+      "how": "把两个元素拖到一起尝试合成，先用图标理解玩法。部分提示为英文。"
     },
     "cycle_used": [
       "https://zoomquilt.org/",
@@ -828,14 +837,15 @@
       "https://stellarium-web.org/",
       "https://sandspiel.club/",
       "https://earth.nullschool.net/zh-cn/",
-      "https://ncase.me/loopy/"
+      "https://ncase.me/loopy/",
+      "https://littlealchemy2.com/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-14 22:03",
-      "success_at": "2026-12-14 22:03",
+      "checked_at": "2026-12-16 03:31",
+      "success_at": "2026-12-16 03:31",
       "offers": [
         {
           "id": "3896600",
@@ -857,19 +867,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-14 22:03",
-      "success_at": "2026-12-14 22:03",
-      "offers": [
-        {
-          "id": "1623730",
-          "name": "Palworld / 幻兽帕鲁",
-          "kind": "trial",
-          "note": "Steam 官方推荐栏标为限时试玩；结束时间和地区资格请打开商店确认。",
-          "url": "https://store.steampowered.com/app/1623730/?cc=cn&l=schinese"
-        }
-      ]
+      "checked_at": "2026-12-16 03:31",
+      "success_at": "2026-12-16 03:31",
+      "offers": []
     }
   },
-  "updated_at": "2026-12-14 22:03",
-  "snake_day": "2026-12-14"
+  "updated_at": "2026-12-16 03:31",
+  "snake_day": "2026-12-16"
 }
