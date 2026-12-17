@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 7,
+    "energy": 52,
     "history": [
       {
         "place": "黄山",
@@ -812,40 +812,41 @@
         "scene": "lake",
         "date": "2026-12-16",
         "rest": false
+      },
+      {
+        "date": "2026-12-17",
+        "place": "在家",
+        "spot": "荷叶小屋",
+        "souvenir": "休息日印章",
+        "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
+        "scene": "lake",
+        "rest": true
       }
     ],
     "travel_count": 67,
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "site": {
-      "name": "小小炼金术",
-      "url": "https://littlealchemy2.com/",
-      "tag": "合成游戏",
-      "hint": "水、火、空气，会合成什么",
-      "how": "把两个元素拖到一起尝试合成，先用图标理解玩法。部分提示为英文。"
+      "name": "窗外的世界",
+      "url": "https://www.window-swap.com/",
+      "tag": "云旅行",
+      "hint": "借一扇别人的窗，看世界",
+      "how": "点打开窗户的按钮，看来自别处的风景和环境声音；部分功能需要注册。"
     },
     "cycle_used": [
-      "https://zoomquilt.org/",
-      "https://www.window-swap.com/",
-      "https://musiclab.chromeexperiments.com/Song-Maker/",
-      "https://radio.garden/",
-      "https://stellarium-web.org/",
-      "https://sandspiel.club/",
-      "https://earth.nullschool.net/zh-cn/",
-      "https://ncase.me/loopy/",
-      "https://littlealchemy2.com/"
+      "https://www.window-swap.com/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-16 19:44",
-      "success_at": "2026-12-16 19:44",
+      "checked_at": "2026-12-17 13:51",
+      "success_at": "2026-12-17 13:51",
       "offers": [
         {
           "id": "3896600",
@@ -867,11 +868,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-16 19:44",
-      "success_at": "2026-12-16 19:44",
+      "checked_at": "2026-12-17 13:51",
+      "success_at": "2026-12-17 13:51",
       "offers": []
     }
   },
-  "updated_at": "2026-12-16 19:44",
-  "snake_day": "2026-12-16"
+  "updated_at": "2026-12-17 13:51",
+  "snake_day": "2026-12-17"
 }
