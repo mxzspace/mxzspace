@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 52,
+    "energy": 34,
     "history": [
       {
         "place": "黄山",
@@ -821,39 +821,57 @@
         "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
         "scene": "lake",
         "rest": true
+      },
+      {
+        "place": "苏州",
+        "spot": "小桥流水",
+        "souvenir": "花窗剪影",
+        "diary": "踩着石板路数桥，最后忘了数到第几座。",
+        "scene": "lake",
+        "date": "2026-12-18",
+        "rest": false
       }
     ],
-    "travel_count": 67,
-    "day": "2026-12-17",
+    "travel_count": 68,
+    "day": "2026-12-18",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "site": {
-      "name": "窗外的世界",
-      "url": "https://www.window-swap.com/",
-      "tag": "云旅行",
-      "hint": "借一扇别人的窗，看世界",
-      "how": "点打开窗户的按钮，看来自别处的风景和环境声音；部分功能需要注册。"
+      "name": "沙粒实验室",
+      "url": "https://sandspiel.club/",
+      "tag": "解压玩具",
+      "hint": "一把沙，一整个小世界",
+      "how": "在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。"
     },
     "cycle_used": [
-      "https://www.window-swap.com/"
+      "https://www.window-swap.com/",
+      "https://sandspiel.club/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-17 13:51",
-      "success_at": "2026-12-17 13:51",
+      "checked_at": "2026-12-18 13:21",
+      "success_at": "2026-12-18 13:21",
       "offers": [
         {
-          "id": "3896600",
-          "name": "Edge of Memories - Legacy Costume Pack",
+          "id": "222621",
+          "name": "The Holiday Express",
           "kind": "keep",
-          "note": "在 12 月 17 日 上午 1:00 前获取该商品，即可免费保留。 存在一些限制。",
-          "url": "https://store.steampowered.com/app/3896600/?cc=cn&l=schinese",
+          "note": "在 2027 年 1 月 4 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。",
+          "url": "https://store.steampowered.com/app/222621/?cc=cn&l=schinese",
+          "dlc": true
+        },
+        {
+          "id": "4680240",
+          "name": "Train Sim World® 7: Metrolink Holiday Train Pack",
+          "kind": "keep",
+          "note": "在 2027 年 1 月 4 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。",
+          "url": "https://store.steampowered.com/app/4680240/?cc=cn&l=schinese",
           "dlc": true
         },
         {
@@ -868,11 +886,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-17 13:51",
-      "success_at": "2026-12-17 13:51",
+      "checked_at": "2026-12-18 13:21",
+      "success_at": "2026-12-18 13:21",
       "offers": []
     }
   },
-  "updated_at": "2026-12-17 13:51",
-  "snake_day": "2026-12-17"
+  "updated_at": "2026-12-18 13:21",
+  "snake_day": "2026-12-18"
 }
