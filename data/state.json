@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 34,
+    "energy": 16,
     "history": [
       {
         "place": "黄山",
@@ -830,33 +830,43 @@
         "scene": "lake",
         "date": "2026-12-18",
         "rest": false
+      },
+      {
+        "place": "成都",
+        "spot": "竹林茶馆",
+        "souvenir": "竹叶明信片",
+        "diary": "喝了一口温热的茶，把午后留给摇晃的竹影。",
+        "scene": "forest",
+        "date": "2026-12-19",
+        "rest": false
       }
     ],
-    "travel_count": 68,
-    "day": "2026-12-18",
+    "travel_count": 69,
+    "day": "2026-12-19",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "site": {
-      "name": "沙粒实验室",
-      "url": "https://sandspiel.club/",
-      "tag": "解压玩具",
-      "hint": "一把沙，一整个小世界",
-      "how": "在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。"
+      "name": "因果小画板",
+      "url": "https://ncase.me/loopy/",
+      "tag": "脑洞实验",
+      "hint": "把想法画成会运转的圈",
+      "how": "先看示例，点圆点上的加减符号，观察变化沿着箭头传递。"
     },
     "cycle_used": [
       "https://www.window-swap.com/",
-      "https://sandspiel.club/"
+      "https://sandspiel.club/",
+      "https://ncase.me/loopy/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-18 13:21",
-      "success_at": "2026-12-18 13:21",
+      "checked_at": "2026-12-19 13:10",
+      "success_at": "2026-12-19 13:10",
       "offers": [
         {
           "id": "222621",
@@ -867,12 +877,28 @@
           "dlc": true
         },
         {
+          "id": "2828470",
+          "name": "HITMAN WOA - The Undying Pack",
+          "kind": "keep",
+          "note": "在 12 月 19 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。",
+          "url": "https://store.steampowered.com/app/2828470/?cc=cn&l=schinese",
+          "dlc": true
+        },
+        {
           "id": "4680240",
           "name": "Train Sim World® 7: Metrolink Holiday Train Pack",
           "kind": "keep",
           "note": "在 2027 年 1 月 4 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。",
           "url": "https://store.steampowered.com/app/4680240/?cc=cn&l=schinese",
           "dlc": true
+        },
+        {
+          "id": "5711280",
+          "name": "Vampire Party",
+          "kind": "keep",
+          "note": "在 12 月 20 日 上午 8:00 前获取该商品，即可免费保留。 存在一些限制。",
+          "url": "https://store.steampowered.com/app/5711280/?cc=cn&l=schinese",
+          "dlc": false
         },
         {
           "id": "844890",
@@ -886,11 +912,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-18 13:21",
-      "success_at": "2026-12-18 13:21",
+      "checked_at": "2026-12-19 13:10",
+      "success_at": "2026-12-19 13:10",
       "offers": []
     }
   },
-  "updated_at": "2026-12-18 13:21",
-  "snake_day": "2026-12-18"
+  "updated_at": "2026-12-19 13:10",
+  "snake_day": "2026-12-19"
 }
