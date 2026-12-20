@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 16,
+    "energy": 61,
     "history": [
       {
         "place": "黄山",
@@ -839,34 +839,44 @@
         "scene": "forest",
         "date": "2026-12-19",
         "rest": false
+      },
+      {
+        "date": "2026-12-20",
+        "place": "在家",
+        "spot": "荷叶小屋",
+        "souvenir": "休息日印章",
+        "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
+        "scene": "lake",
+        "rest": true
       }
     ],
     "travel_count": 69,
-    "day": "2026-12-19",
+    "day": "2026-12-20",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "site": {
-      "name": "因果小画板",
-      "url": "https://ncase.me/loopy/",
-      "tag": "脑洞实验",
-      "hint": "把想法画成会运转的圈",
-      "how": "先看示例，点圆点上的加减符号，观察变化沿着箭头传递。"
+      "name": "无尽画卷",
+      "url": "https://zoomquilt.org/",
+      "tag": "视觉旅行",
+      "hint": "一幅永远走不到尽头的画",
+      "how": "打开后看画面不断放大，按页面提示可以调整速度。"
     },
     "cycle_used": [
       "https://www.window-swap.com/",
       "https://sandspiel.club/",
-      "https://ncase.me/loopy/"
+      "https://ncase.me/loopy/",
+      "https://zoomquilt.org/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-19 13:10",
-      "success_at": "2026-12-19 13:10",
+      "checked_at": "2026-12-20 12:58",
+      "success_at": "2026-12-20 12:58",
       "offers": [
         {
           "id": "222621",
@@ -874,14 +884,6 @@
           "kind": "keep",
           "note": "在 2027 年 1 月 4 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。",
           "url": "https://store.steampowered.com/app/222621/?cc=cn&l=schinese",
-          "dlc": true
-        },
-        {
-          "id": "2828470",
-          "name": "HITMAN WOA - The Undying Pack",
-          "kind": "keep",
-          "note": "在 12 月 19 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。",
-          "url": "https://store.steampowered.com/app/2828470/?cc=cn&l=schinese",
           "dlc": true
         },
         {
@@ -912,11 +914,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-19 13:10",
-      "success_at": "2026-12-19 13:10",
+      "checked_at": "2026-12-20 12:58",
+      "success_at": "2026-12-20 12:58",
       "offers": []
     }
   },
-  "updated_at": "2026-12-19 13:10",
-  "snake_day": "2026-12-19"
+  "updated_at": "2026-12-20 12:58",
+  "snake_day": "2026-12-20"
 }
