@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 61,
+    "energy": 43,
     "history": [
       {
         "place": "黄山",
@@ -848,35 +848,45 @@
         "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
         "scene": "lake",
         "rest": true
+      },
+      {
+        "place": "桂林",
+        "spot": "山水之间",
+        "souvenir": "竹筏船票",
+        "diary": "坐在竹筏上晃晃悠悠，看青山慢慢往后退。",
+        "scene": "mountain",
+        "date": "2026-12-21",
+        "rest": false
       }
     ],
-    "travel_count": 69,
-    "day": "2026-12-20",
+    "travel_count": 70,
+    "day": "2026-12-21",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "site": {
-      "name": "无尽画卷",
-      "url": "https://zoomquilt.org/",
-      "tag": "视觉旅行",
-      "hint": "一幅永远走不到尽头的画",
-      "how": "打开后看画面不断放大，按页面提示可以调整速度。"
+      "name": "掌上星空",
+      "url": "https://stellarium-web.org/",
+      "tag": "看星星",
+      "hint": "今晚，抬头之外的宇宙",
+      "how": "拖动画面转动视角，滚轮缩放；可以搜索星体。部分菜单为英文，不影响看星空。"
     },
     "cycle_used": [
       "https://www.window-swap.com/",
       "https://sandspiel.club/",
       "https://ncase.me/loopy/",
-      "https://zoomquilt.org/"
+      "https://zoomquilt.org/",
+      "https://stellarium-web.org/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-20 12:58",
-      "success_at": "2026-12-20 12:58",
+      "checked_at": "2026-12-21 13:39",
+      "success_at": "2026-12-21 13:39",
       "offers": [
         {
           "id": "222621",
@@ -895,14 +905,6 @@
           "dlc": true
         },
         {
-          "id": "5711280",
-          "name": "Vampire Party",
-          "kind": "keep",
-          "note": "在 12 月 20 日 上午 8:00 前获取该商品，即可免费保留。 存在一些限制。",
-          "url": "https://store.steampowered.com/app/5711280/?cc=cn&l=schinese",
-          "dlc": false
-        },
-        {
           "id": "844890",
           "name": "《战舰世界》—入门包：石锤号",
           "kind": "keep",
@@ -914,11 +916,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-20 12:58",
-      "success_at": "2026-12-20 12:58",
+      "checked_at": "2026-12-21 13:39",
+      "success_at": "2026-12-21 13:39",
       "offers": []
     }
   },
-  "updated_at": "2026-12-20 12:58",
-  "snake_day": "2026-12-20"
+  "updated_at": "2026-12-21 13:39",
+  "snake_day": "2026-12-21"
 }
