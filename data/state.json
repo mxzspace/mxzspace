@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 52,
+    "energy": 34,
     "history": [
       {
         "place": "黄山",
@@ -884,22 +884,31 @@
         "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
         "scene": "lake",
         "rest": true
+      },
+      {
+        "place": "景德镇",
+        "spot": "陶器小铺",
+        "souvenir": "青花小杯",
+        "diary": "在转盘前发呆，泥巴转着转着就变成了杯子。",
+        "scene": "city",
+        "date": "2026-12-25",
+        "rest": false
       }
     ],
-    "travel_count": 72,
-    "day": "2026-12-24",
+    "travel_count": 73,
+    "day": "2026-12-25",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "site": {
-      "name": "地球风场",
-      "url": "https://earth.nullschool.net/zh-cn/",
-      "tag": "地球观察",
-      "hint": "一颗会流动的地球",
-      "how": "拖动地球、滚轮缩放，看空气在地球上画线。左下角可切换图层。"
+      "name": "全球电台花园",
+      "url": "https://radio.garden/",
+      "tag": "声音旅行",
+      "hint": "把地球当成收音机",
+      "how": "拖动地球选择绿色圆点，听当地电台；浏览器可能需要先点一下才会播放声音。"
     },
     "cycle_used": [
       "https://www.window-swap.com/",
@@ -909,14 +918,15 @@
       "https://stellarium-web.org/",
       "https://littlealchemy2.com/",
       "https://musiclab.chromeexperiments.com/Song-Maker/",
-      "https://earth.nullschool.net/zh-cn/"
+      "https://earth.nullschool.net/zh-cn/",
+      "https://radio.garden/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-24 14:02",
-      "success_at": "2026-12-24 14:02",
+      "checked_at": "2026-12-25 13:58",
+      "success_at": "2026-12-25 13:58",
       "offers": [
         {
           "id": "222621",
@@ -954,11 +964,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-24 14:02",
-      "success_at": "2026-12-24 14:02",
+      "checked_at": "2026-12-25 13:58",
+      "success_at": "2026-12-25 13:58",
       "offers": []
     }
   },
-  "updated_at": "2026-12-24 14:02",
-  "snake_day": "2026-12-24"
+  "updated_at": "2026-12-25 13:58",
+  "snake_day": "2026-12-25"
 }
