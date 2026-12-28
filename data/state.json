@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 61,
+    "energy": 43,
     "history": [
       {
         "place": "黄山",
@@ -911,33 +911,43 @@
         "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
         "scene": "lake",
         "rest": true
+      },
+      {
+        "place": "黄山",
+        "spot": "云海山间",
+        "souvenir": "松针书签",
+        "diary": "背着饭团爬到山顶，云朵就在脚下排队。",
+        "scene": "mountain",
+        "date": "2026-12-28",
+        "rest": false
       }
     ],
-    "travel_count": 74,
-    "day": "2026-12-27",
+    "travel_count": 75,
+    "day": "2026-12-28",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "site": {
-      "name": "全球电台花园",
-      "url": "https://radio.garden/",
-      "tag": "声音旅行",
-      "hint": "把地球当成收音机",
-      "how": "拖动地球选择绿色圆点，听当地电台；浏览器可能需要先点一下才会播放声音。"
+      "name": "沙粒实验室",
+      "url": "https://sandspiel.club/",
+      "tag": "解压玩具",
+      "hint": "一把沙，一整个小世界",
+      "how": "在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。"
     },
     "cycle_used": [
       "https://littlealchemy2.com/",
-      "https://radio.garden/"
+      "https://radio.garden/",
+      "https://sandspiel.club/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-27 13:43",
-      "success_at": "2026-12-27 13:43",
+      "checked_at": "2026-12-28 14:30",
+      "success_at": "2026-12-28 14:30",
       "offers": [
         {
           "id": "222621",
@@ -967,11 +977,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-27 13:43",
-      "success_at": "2026-12-27 13:43",
+      "checked_at": "2026-12-28 14:30",
+      "success_at": "2026-12-28 14:30",
       "offers": []
     }
   },
-  "updated_at": "2026-12-27 13:43",
-  "snake_day": "2026-12-27"
+  "updated_at": "2026-12-28 14:30",
+  "snake_day": "2026-12-28"
 }
