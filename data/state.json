@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 43,
+    "energy": 25,
     "history": [
       {
         "place": "黄山",
@@ -920,34 +920,44 @@
         "scene": "mountain",
         "date": "2026-12-28",
         "rest": false
+      },
+      {
+        "place": "大理",
+        "spot": "洱海边",
+        "souvenir": "蓝色石子",
+        "diary": "风把围巾吹成一面小旗，湖面像揉碎的蓝玻璃。",
+        "scene": "lake",
+        "date": "2026-12-29",
+        "rest": false
       }
     ],
-    "travel_count": 75,
-    "day": "2026-12-28",
+    "travel_count": 76,
+    "day": "2026-12-29",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "site": {
-      "name": "沙粒实验室",
-      "url": "https://sandspiel.club/",
-      "tag": "解压玩具",
-      "hint": "一把沙，一整个小世界",
-      "how": "在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。"
+      "name": "掌上星空",
+      "url": "https://stellarium-web.org/",
+      "tag": "看星星",
+      "hint": "今晚，抬头之外的宇宙",
+      "how": "拖动画面转动视角，滚轮缩放；可以搜索星体。部分菜单为英文，不影响看星空。"
     },
     "cycle_used": [
       "https://littlealchemy2.com/",
       "https://radio.garden/",
-      "https://sandspiel.club/"
+      "https://sandspiel.club/",
+      "https://stellarium-web.org/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-28 14:30",
-      "success_at": "2026-12-28 14:30",
+      "checked_at": "2026-12-29 15:05",
+      "success_at": "2026-12-29 15:05",
       "offers": [
         {
           "id": "222621",
@@ -964,24 +974,16 @@
           "note": "在 2027 年 1 月 4 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。",
           "url": "https://store.steampowered.com/app/4680240/?cc=cn&l=schinese",
           "dlc": true
-        },
-        {
-          "id": "5557680",
-          "name": "Avatar Legends: The Fighting Game - Tagah Character Pack",
-          "kind": "keep",
-          "note": "在 12 月 28 日 上午 9:00 前获取该商品，即可免费保留。 存在一些限制。",
-          "url": "https://store.steampowered.com/app/5557680/?cc=cn&l=schinese",
-          "dlc": true
         }
       ]
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-28 14:30",
-      "success_at": "2026-12-28 14:30",
+      "checked_at": "2026-12-29 15:05",
+      "success_at": "2026-12-29 15:05",
       "offers": []
     }
   },
-  "updated_at": "2026-12-28 14:30",
-  "snake_day": "2026-12-28"
+  "updated_at": "2026-12-29 15:05",
+  "snake_day": "2026-12-29"
 }

@@ -2,7 +2,7 @@
 
 <p align="center"><a href="#steam">🎮 捡游戏</a>　·　<a href="#frog">🐸 看小呱</a>　·　<a href="#box">🎁 拆盲盒</a>　·　<a href="#snake">🐍 看贪吃蛇</a>　·　<a href="https://github.com/mxzspace/mxzspace/blob/main/使用指南.md">📖 操作备忘</a></p>
 
-> 上次更新：北京时间 2026-12-28 14:30 · 每天 08:17 自动更新。
+> 上次更新：北京时间 2026-12-29 15:05 · 每天 08:17 自动更新。
 
 <a id="steam"></a>
 ## 🎮 Steam 免费游戏雷达
@@ -11,17 +11,15 @@
 
 ### 🎁 限时领取 · 永久保留
 
-检查时间：2026-12-28 14:30（北京时间）
+检查时间：2026-12-29 15:05（北京时间）
 
 <p><strong>The Holiday Express</strong> · 游戏附加内容，可能需要本体<br>在 2027 年 1 月 4 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。<br><a href="https://store.steampowered.com/app/222621/?cc=cn&amp;l=schinese">去 Steam 看看 →</a></p>
 
 <p><strong>Train Sim World® 7: Metrolink Holiday Train Pack</strong> · 游戏附加内容，可能需要本体<br>在 2027 年 1 月 4 日 上午 10:00 前获取该商品，即可免费保留。 存在一些限制。<br><a href="https://store.steampowered.com/app/4680240/?cc=cn&amp;l=schinese">去 Steam 看看 →</a></p>
 
-<p><strong>Avatar Legends: The Fighting Game - Tagah Character Pack</strong> · 游戏附加内容，可能需要本体<br>在 12 月 28 日 上午 9:00 前获取该商品，即可免费保留。 存在一些限制。<br><a href="https://store.steampowered.com/app/5557680/?cc=cn&amp;l=schinese">去 Steam 看看 →</a></p>
-
 ### ⏳ 免费周末 · 限时试玩
 
-检查时间：2026-12-28 14:30（北京时间）
+检查时间：2026-12-29 15:05（北京时间）
 
 这次没查到，明天再看看。
 
@@ -30,9 +28,9 @@
 <a id="frog"></a>
 ## 🐸 小呱的慢旅行
 
-![小呱今天的明信片](https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/frog-4f930c69c95e.svg)
+![小呱今天的明信片](https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/frog-6b27cb176535.svg)
 
-**体力：43/100**　·　**旅行：75 次**　·　**明天：体力够就出发**
+**体力：25/100**　·　**旅行：76 次**　·　**明天：体力够就出发**
 
 今天还没喂。
 
@@ -40,21 +38,21 @@
 
 <sub>点完操作，还要在下一页点绿色的「Submit new issue」（提交），再回来刷新。每天喂一次就够，不喂也会自己休息。</sub>
 
-![最近的旅行足迹](https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/footprints.svg?v=2026-12-28)
+![最近的旅行足迹](https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/footprints.svg?v=2026-12-29)
 
 <a id="box"></a>
 ## 🎁 今日网站盲盒
 
-**2026-12-28**　·　提示：**一把沙，一整个小世界**
+**2026-12-29**　·　提示：**今晚，抬头之外的宇宙**
 
 <details>
 <summary>拆开看看</summary>
 
-### 沙粒实验室
+### 掌上星空
 
-**解压玩具** · 在画布上拖动鼠标撒下材料，看它们流动、堆积和发生变化。菜单名称为英文，可逐个试。
+**看星星** · 拖动画面转动视角，滚轮缩放；可以搜索星体。部分菜单为英文，不影响看星空。
 
-[🚀 打开今天的网站](https://sandspiel.club/)
+[🚀 打开今天的网站](https://stellarium-web.org/)
 
 每天换一个，一轮抽完再重复。遇到英文就用浏览器翻译。
 
@@ -64,11 +62,11 @@
 ## 🐍 我的贡献贪吃蛇
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/snake-dark-643fd12d60af.svg">
-  <img alt="贪吃蛇正在吃我的真实 GitHub 贡献格子" src="https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/snake-643fd12d60af.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/snake-dark-ca5c28396d32.svg">
+  <img alt="贪吃蛇正在吃我的真实 GitHub 贡献格子" src="https://raw.githubusercontent.com/mxzspace/mxzspace/main/assets/snake-ca5c28396d32.svg" width="100%">
 </picture>
 
-更新于 2026-12-28 · 看看最近的贡献格子。
+更新于 2026-12-29 · 看看最近的贡献格子。
 
 <sub>动画来源：<a href="https://github.com/Platane/snk">Platane/snk</a></sub>
 
