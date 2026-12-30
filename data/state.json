@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 25,
+    "energy": 7,
     "history": [
       {
         "place": "黄山",
@@ -929,35 +929,45 @@
         "scene": "lake",
         "date": "2026-12-29",
         "rest": false
+      },
+      {
+        "place": "青岛",
+        "spot": "海岸灯塔",
+        "souvenir": "灯塔贴纸",
+        "diary": "海风有一点咸，远处的灯塔像在对我眨眼。",
+        "scene": "sea",
+        "date": "2026-12-30",
+        "rest": false
       }
     ],
-    "travel_count": 76,
-    "day": "2026-12-29",
+    "travel_count": 77,
+    "day": "2026-12-30",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "site": {
-      "name": "掌上星空",
-      "url": "https://stellarium-web.org/",
-      "tag": "看星星",
-      "hint": "今晚，抬头之外的宇宙",
-      "how": "拖动画面转动视角，滚轮缩放；可以搜索星体。部分菜单为英文，不影响看星空。"
+      "name": "地球风场",
+      "url": "https://earth.nullschool.net/zh-cn/",
+      "tag": "地球观察",
+      "hint": "一颗会流动的地球",
+      "how": "拖动地球、滚轮缩放，看空气在地球上画线。左下角可切换图层。"
     },
     "cycle_used": [
       "https://littlealchemy2.com/",
       "https://radio.garden/",
       "https://sandspiel.club/",
-      "https://stellarium-web.org/"
+      "https://stellarium-web.org/",
+      "https://earth.nullschool.net/zh-cn/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-29 15:05",
-      "success_at": "2026-12-29 15:05",
+      "checked_at": "2026-12-30 14:24",
+      "success_at": "2026-12-30 14:24",
       "offers": [
         {
           "id": "222621",
@@ -979,11 +989,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-29 15:05",
-      "success_at": "2026-12-29 15:05",
+      "checked_at": "2026-12-30 14:24",
+      "success_at": "2026-12-30 14:24",
       "offers": []
     }
   },
-  "updated_at": "2026-12-29 15:05",
-  "snake_day": "2026-12-29"
+  "updated_at": "2026-12-30 14:24",
+  "snake_day": "2026-12-30"
 }
