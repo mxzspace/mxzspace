@@ -1,7 +1,7 @@
 {
   "frog": {
     "name": "小呱",
-    "energy": 7,
+    "energy": 52,
     "history": [
       {
         "place": "黄山",
@@ -938,36 +938,46 @@
         "scene": "sea",
         "date": "2026-12-30",
         "rest": false
+      },
+      {
+        "date": "2026-12-31",
+        "place": "在家",
+        "spot": "荷叶小屋",
+        "souvenir": "休息日印章",
+        "diary": "泡一杯热茶，把收来的纪念品摆好。今天先好好休息，明天再看远方。",
+        "scene": "lake",
+        "rest": true
       }
     ],
     "travel_count": 77,
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "rest_next": false,
     "message": "主页已更新。",
     "fed_day": "2026-09-24"
   },
   "box": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "site": {
-      "name": "地球风场",
-      "url": "https://earth.nullschool.net/zh-cn/",
-      "tag": "地球观察",
-      "hint": "一颗会流动的地球",
-      "how": "拖动地球、滚轮缩放，看空气在地球上画线。左下角可切换图层。"
+      "name": "因果小画板",
+      "url": "https://ncase.me/loopy/",
+      "tag": "脑洞实验",
+      "hint": "把想法画成会运转的圈",
+      "how": "先看示例，点圆点上的加减符号，观察变化沿着箭头传递。"
     },
     "cycle_used": [
       "https://littlealchemy2.com/",
       "https://radio.garden/",
       "https://sandspiel.club/",
       "https://stellarium-web.org/",
-      "https://earth.nullschool.net/zh-cn/"
+      "https://earth.nullschool.net/zh-cn/",
+      "https://ncase.me/loopy/"
     ]
   },
   "steam": {
     "keep": {
       "ok": true,
-      "checked_at": "2026-12-30 14:24",
-      "success_at": "2026-12-30 14:24",
+      "checked_at": "2026-12-31 14:20",
+      "success_at": "2026-12-31 14:20",
       "offers": [
         {
           "id": "222621",
@@ -989,11 +999,11 @@
     },
     "trial": {
       "ok": true,
-      "checked_at": "2026-12-30 14:24",
-      "success_at": "2026-12-30 14:24",
+      "checked_at": "2026-12-31 14:20",
+      "success_at": "2026-12-31 14:20",
       "offers": []
     }
   },
-  "updated_at": "2026-12-30 14:24",
-  "snake_day": "2026-12-30"
+  "updated_at": "2026-12-31 14:20",
+  "snake_day": "2026-12-31"
 }
